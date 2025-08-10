@@ -105,13 +105,13 @@ fullname_label.grid(row=1, column=1, sticky='w')
 stats_frame = Frame(profile_frame, bg='black')
 stats_frame.grid(row=2, column=1, sticky='w', pady=10)
 
-posts_label = Label(stats_frame, text="Posts\n0", font=('Arial', 12), fg='white', bg='black', justify=CENTER)
+posts_label = Label(stats_frame, text="", font=('Arial', 12), fg='white', bg='black', justify=CENTER)
 posts_label.grid(row=0, column=0, padx=15)
 
-followers_label = Label(stats_frame, text="Followers\n0", font=('Arial', 12), fg='white', bg='black', justify=CENTER)
+followers_label = Label(stats_frame, text="", font=('Arial', 12), fg='white', bg='black', justify=CENTER)
 followers_label.grid(row=0, column=1, padx=15)
 
-following_label = Label(stats_frame, text="Following\n0", font=('Arial', 12), fg='white', bg='black', justify=CENTER)
+following_label = Label(stats_frame, text="", font=('Arial', 12), fg='white', bg='black', justify=CENTER)
 following_label.grid(row=0, column=2, padx=15)
 
 bio_label = Label(window, text="", font=('Arial', 12), fg='white', bg='black', justify=LEFT, wraplength=460)
