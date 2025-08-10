@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="62e3e13e-bcbc-4fd9-8d2d-3c21c6e27779" name="Changes" comment="edit it according to clean code principle">
+    <list default="true" id="62e3e13e-bcbc-4fd9-8d2d-3c21c6e27779" name="Changes" comment="edit designing">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -56,7 +56,7 @@
       <option name="presentableId" value="Default" />
       <updated>1754765703009</updated>
       <workItem from="1754765704038" duration="142000" />
-      <workItem from="1754766164677" duration="9789000" />
+      <workItem from="1754766164677" duration="10429000" />
     </task>
     <task id="LOCAL-00001" summary="add instaloader library">
       <option name="closed" value="true" />
@@ -90,7 +90,15 @@
       <option name="project" value="LOCAL" />
       <updated>1754824309317</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="edit designing">
+      <option name="closed" value="true" />
+      <created>1754829074883</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1754829074883</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -112,7 +120,8 @@
     <MESSAGE value="add get image and on entry change methods" />
     <MESSAGE value="add bio, username, followings and followers to the window" />
     <MESSAGE value="edit it according to clean code principle" />
-    <option name="LAST_COMMIT_MESSAGE" value="edit it according to clean code principle" />
+    <MESSAGE value="edit designing" />
+    <option name="LAST_COMMIT_MESSAGE" value="edit designing" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -126,6 +135,6 @@
     </breakpoint-manager>
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/instaProfileDownloader$main.coverage" NAME="main Coverage Results" MODIFIED="1754828470198" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/instaProfileDownloader$main.coverage" NAME="main Coverage Results" MODIFIED="1754829019839" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
